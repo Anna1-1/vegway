@@ -17,7 +17,7 @@ export const featureFlags = {
   // SET TO `true` TO ENABLE SITE-WIDE MAINTENANCE MODE
   // When true, all routes redirect to the `/please-hold` page.
   // The main application is inaccessible until this is set back to `false`.
-  holdingPage: false,
+  holdingPage: true,
   
   // Controls all UI related to the "About" page.
   // Governs: Header links, Footer links, Home page "Learn More" button.
